@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cleaner is an on-device content filter for Android. Download it, set up protection, and try the built-in visual check.">
+  <meta name="theme-color" content="#0d201b">
+  <title>Cleaner for Android</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="./">Cleaner</a>
+    <nav aria-label="Main navigation"><a href="#setup">Setup</a><a href="#privacy">Privacy</a></nav>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <p class="eyebrow">Content filtering for Android</p>
+        <h1>More control over what appears on your phone.</h1>
+        <p class="intro">Cleaner checks the screen on your device and covers content that matches your filter settings.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/keyneom/cleaner-downloads/releases/latest">Download for Android <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#setup">Installation guide</a>
+        </div>
+        <p class="note">Android 10 or later · 64-bit ARM</p>
+      </div>
+      <aside class="phone-card" aria-label="Example protection status">
+        <div class="phone-header"><span>Cleaner</span><span class="demo">Example</span></div>
+        <div class="status-mark" aria-hidden="true">✓</div>
+        <p class="phone-title">Protection active</p>
+        <p class="phone-caption">Standard mode · On-device</p>
+      </aside>
+    </section>
+
+    <section class="wrap detail" id="setup">
+      <h2>Set up protection</h2>
+      <ol>
+        <li><strong>Download and install.</strong> Choose the APK from the release page. Android may ask you to allow installation from your browser or file manager.</li>
+        <li><strong>Enable Cleaner.</strong> Open the app and follow the Accessibility setup. If Android marks Accessibility as restricted, review the app’s permissions and allow restricted settings from App info.</li>
+        <li><strong>Start filtering.</strong> Tap <b>Start filter</b> and approve whole-screen sharing. If Android ends sharing when you lock the phone, resume protection after unlocking.</li>
+      </ol>
+      <p>If your build offers <b>Open test image</b>, use it to check that covers appear on a clothed example.</p>
+      <a class="text-link" href="https://github.com/keyneom/cleaner-downloads/releases">Release notes and checksums</a>
+    </section>
+
+    <section class="wrap detail" id="privacy">
+      <h2>What Cleaner accesses</h2>
+      <p>With your permission, Cleaner uses Accessibility and screen sharing to analyze visible content and draw covers. Features vary by version. Builds with audio filtering analyze supported media playback on your device. Android can exclude protected screens and some audio sources.</p>
+      <p>Filtering runs on the phone. In builds with feedback storage, optional reports can save selected frames or audio in Cleaner’s app storage. You can clear saved feedback in the app. If you use DNS filtering, DNS requests go to the resolver you select.</p>
+      <p>This download site has no account form or analytics script. GitHub hosts the site and APK downloads under its own privacy policy.</p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Cleaner for Android</span>
+    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy policy</a>
+  </footer>
+</body>
+</html>
